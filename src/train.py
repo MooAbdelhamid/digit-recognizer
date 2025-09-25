@@ -18,3 +18,6 @@ model.fit(x_train, y_train, epochs = 5, validation_data = (x_test, y_test))
 test_loss, test_acc = model.evaluate(x_test, y_test)
 print(f"\n Test Accuracy: {test_acc:.4f}")
 
+model.save('../saved_model/mnist_model.keras')
+
+
